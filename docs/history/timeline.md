@@ -8,3 +8,4 @@
 - 2022-08-28: perf: optimize rule matching algorithm
 - 2022-09-27: perf: improve cache efficiency
 - 2022-10-27: test: add integration tests for payer logic
+- 2022-11-26: docs: update medical billing guidelines
