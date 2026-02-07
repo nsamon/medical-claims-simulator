@@ -19,3 +19,4 @@
 - 2023-07-24: feat: enhance claim validation logic
 - 2023-08-23: fix: resolve adjudication edge case
 - 2023-09-22: feat: enhance claim validation logic
+- 2023-10-22: perf: optimize rule matching algorithm
