@@ -4,3 +4,4 @@
 - 2022-04-30: docs: update medical billing guidelines
 - 2022-05-30: feat: implement batch processing
 - 2022-06-29: perf: improve cache efficiency
+- 2022-07-29: feat: implement batch processing
