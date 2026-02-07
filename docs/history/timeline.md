@@ -24,3 +24,4 @@
 - 2023-12-21: docs: update medical billing guidelines
 - 2024-01-20: perf: optimize rule matching algorithm
 - 2024-02-19: fix: resolve adjudication edge case
+- 2024-03-20: perf: improve cache efficiency
