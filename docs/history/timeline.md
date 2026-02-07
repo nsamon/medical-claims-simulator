@@ -1,3 +1,4 @@
 # Development Timeline
 
 - 2022-03-31: feat: add new CPT code support
+- 2022-04-30: docs: update medical billing guidelines
