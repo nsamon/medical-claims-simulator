@@ -12,3 +12,4 @@
 - 2022-12-26: perf: optimize rule matching algorithm
 - 2023-01-25: feat: implement batch processing
 - 2023-02-24: feat: enhance claim validation logic
+- 2023-03-26: docs: update medical billing guidelines
