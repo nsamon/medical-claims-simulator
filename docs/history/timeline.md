@@ -3,3 +3,4 @@
 - 2022-03-31: feat: add new CPT code support
 - 2022-04-30: docs: update medical billing guidelines
 - 2022-05-30: feat: implement batch processing
+- 2022-06-29: perf: improve cache efficiency
