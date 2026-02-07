@@ -7,3 +7,4 @@
 - 2022-07-29: feat: implement batch processing
 - 2022-08-28: perf: optimize rule matching algorithm
 - 2022-09-27: perf: improve cache efficiency
+- 2022-10-27: test: add integration tests for payer logic
